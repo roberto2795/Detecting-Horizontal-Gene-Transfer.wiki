@@ -1,0 +1,9 @@
+# Goals:
+* Get a database of E. Coli bacteria  
+* National Center for Biotechnology Information (GenBank)
+* Research the sensor for the initial neural network inputs
+* Make a correlation between sensors to keep the most important
+* Research the new types of sensors to add to the new model
+* Propose a new model to the neuronal clasificador (New Neuronal Network)
+* Define the window size (number of nucleotides) to the N.N.N input 
+* Change the way to take (chose) the window size (input size)
