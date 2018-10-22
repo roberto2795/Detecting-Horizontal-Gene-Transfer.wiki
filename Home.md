@@ -1,2 +1,2 @@
-Welcome to the Detecting-Horizontal-Gene-Transfer wiki!
+# Welcome to the Detecting-Horizontal-Gene-Transfer wiki!
 This project is about implemented machine learning algorithms to detect horizontal transfer phenomena in genetic material introducing semi-local variables that depend on the primary sequence of DNA.
